@@ -1,0 +1,1 @@
+# fcc_world_cup initgit add README.mdgit commit -m first commitgit branch -M maingit remote add origin https://github.com/antonio63963/fcc_world_cup.gitgit push -u origin main
