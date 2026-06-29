@@ -111,3 +111,8 @@ clear
 echo "# fcc_world_cup" initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/antonio63963/fcc_world_cup.gitgit push -u origin main >> README.mdgit
 git status
 git add .
+git status
+git commit -m "done world cup db"
+pg_dump -CC --username=freecodecamp --dbname=worldcup > worldcup.sql
+git status
+git add .
